@@ -14,7 +14,7 @@
 2. `02_Data_Survei_dan_Spasial/`
    - `sig_dau_6_layers.gpkg` — GeoPackage 6+1 layer (admin_dau, jalan_osm, titik_survei, poi_dau, tutupan_lahan, kepadatan_penduduk, jejak_survei).
    - `Tabel_Survei_Dau_100_Titik_Terverifikasi.xlsx` — Workbook Excel 5 tab dengan rumus dinamis, validasi data, & grafik.
-   - `titik_survei_100_terverifikasi.csv` & `.geojson`, `jejak_gps_survei.geojson`, `SUMBER_PETA.txt`.
+   - `titik_survei_100_terverifikasi.csv` & `.geojson`, `jejak_gps_survei.geojson`, `SUMBER_PETA.txt`. `FOTO_LAPANGAN`
 3. `03_Database_PostGIS/`
    - `schema_dan_dump_dau.sql` — DDL 6 tabel PostGIS, indeks GiST, & INSERT data lengkap.
    - `7_query_spasial_postgis.sql` — 7 query spasial (ST_Within, ST_DWithin, KNN <->, ST_Intersection, ST_Area, ST_IsValid, ST_AsGeoJSON).
