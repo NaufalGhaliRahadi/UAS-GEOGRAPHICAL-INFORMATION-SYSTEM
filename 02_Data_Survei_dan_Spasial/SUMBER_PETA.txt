@@ -1,0 +1,5 @@
+﻿Peta orientasi survei Kecamatan Dau
+Jalan dan nama tempat: © OpenStreetMap contributors. Open Database License (ODbL).
+Lisensi dan atribusi: https://www.openstreetmap.org/copyright
+Batas kecamatan: Badan Informasi Geospasial, layer BATAS_KECAMATAN_AR.
+Layanan: https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KECAMATAN_AR/MapServer/0
