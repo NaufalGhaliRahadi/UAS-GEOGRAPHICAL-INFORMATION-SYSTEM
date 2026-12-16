@@ -1,8 +1,8 @@
 # Paket Deliverable Lengkap UAS SIG — Kecamatan Dau, Kabupaten Malang
 
 **Tim Penyusun:**
-- Achmad Musyaffa' Taufiqi (NIM 240605110161)
-- Alfarisi Akbar (NIM 240605110002)
+- Naufal Ghali Rahadi (NIM 240605110161)
+- pandhu syach aryanto (NIM 240605110002)
 
 **Sistem Koordinat:** WGS 84 / UTM Zone 49S (`EPSG:32749`) | **Luas Studi:** 6955.72 Ha (10 Desa Resmi)
 
